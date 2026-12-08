@@ -208,3 +208,12 @@ flowchart LR
 - [ChatGPT Pro 5X / 20X / 50X 套餐对比与国内充值指南](./docs/chatgpt-pro-recharge-guide.md)
 - [Google Gemini AI Ultra 5x 国内开通与充值教程](./docs/gemini-ultra-recharge-guide.md)
 - [ChatGPT 充值常见问题、安全须知与企业开票说明](./docs/chatgpt-recharge-faq.md)
+
+<!-- AUTO-SYNC-START -->
+### 最新同步实战教程（自动更新）
+
+- `2026-12-08` · [高频写代码选 ChatGPT Plus 加点数，还是直接上 Pro 5X？算清这笔账](./docs/articles/guide-pro-5x-vs-plus-codex.md)
+- `2026-12-08` · [Codex CLI 写代码额度不够用怎么办？250 / 500 / 1000 点数选购攻略](./docs/articles/guide-codex-cli-credits-guide.md)
+
+👉 查看全部 2 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+<!-- AUTO-SYNC-END -->
