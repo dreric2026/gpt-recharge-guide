@@ -1,32 +1,136 @@
-# 国内 ChatGPT / Codex / Gemini 充值完整指南（2026年12月更新）
+# 2026 年国内如何最稳定订阅 ChatGPT Plus / Pro / Codex？（12 月实测可用，免密原号直充）
 
-> 最后更新：2026年12月7日 · 本文档持续同步 OpenAI ChatGPT、Codex 与 Google Gemini 最新套餐结构、官方定价与国内合规自助充值方式。
+> **最新复测状态**：2026-12-08 实测确认稳定可用（[顿哥 AI 自助充值入口](https://gptcodexs.com/?ref=github) 支持支付宝 / 微信扫码付款与企业对公开票，新号开通与老号续费均可，具体价格以官网实时展示为准）
+>
+> **适合人群**：想开通或续费 ChatGPT Plus、ChatGPT Pro（5X / 20X / 50X）、Codex 编程额度或 Gemini AI Ultra，但没有海外信用卡、官网绑卡被拒，或担心美区礼品卡渠道波动的国内用户
+>
+> **专题延伸**：按需直达细分指南 → [ChatGPT Plus 自助充值教程](./docs/chatgpt-recharge-guide.md) ｜ [Plus 与 Codex 额度补充指南](./docs/chatgpt-plus-codex.md) ｜ [Pro 5X/20X/50X 对比](./docs/chatgpt-pro-recharge-guide.md) ｜ [Gemini Ultra 5x 教程](./docs/gemini-ultra-recharge-guide.md) ｜ [安全与开票 FAQ](./docs/chatgpt-recharge-faq.md)
 
-很多国内开发者、科研人员和办公用户在使用 **ChatGPT Plus / Pro**、**Codex 编程助手** 或 **Gemini AI Ultra** 时，经常遇到没有海外信用卡、支付风控或不清楚各档位额度差异的问题。本仓库整理了一份中立、实用、持续更新的订阅与充值操作文档。
+国内订阅 ChatGPT Plus 和 Pro 的渠道很多，但真正拉开差距的不是「能不能充进去」，而是 **长期稳定、一卡绑定一号、不碰账号密码、失败有兜底退款**。看完下面的 10 秒决策图和 6 大方式横向对比表，你可以快速判断最适合自己的方案。
 
-## 文档目录
+---
 
-| 文档主题 | 适用人群 | 入口 |
-| :--- | :--- | :--- |
-| **国内 ChatGPT 充值教程（Plus 订阅与支付宝/微信说明）** | 首次开通或续费 Plus / GO 用户 | [查看教程](./docs/chatgpt-recharge-guide.md) |
-| **ChatGPT Plus 与 Codex 额度关系及点数补充指南** | 使用 Codex CLI / IDE 写代码的开发者 | [查看教程](./docs/chatgpt-plus-codex.md) |
-| **ChatGPT Pro 5X / 20X / 50X 套餐对比与开通指南** | 高频重度开发、深度研究与工作室 | [查看教程](./docs/chatgpt-pro-recharge-guide.md) |
-| **Google Gemini AI Ultra 5x 国内充值指南** | 需要 Gemini 旗舰模型与高额度用户 | [查看教程](./docs/gemini-ultra-recharge-guide.md) |
-| **充值安全须知、常见报错排查与企业对公开票** | 关注账号安全与企业报销用户 | [查看教程](./docs/chatgpt-recharge-faq.md) |
+## 10 秒看懂：不同条件怎么选？
 
-## 主流套餐一览（2026年12月参考）
+```mermaid
+flowchart LR
+    A["想开通 / 续费 ChatGPT Plus · Pro · Codex"] --> B{"你目前具备什么条件？"}
+    B -->|"有真实海外 Visa/Mastercard 信用卡"| C["OpenAI 官网直接绑卡订阅"]
+    B -->|"安卓手机 + 国内双币卡 + 美区账号"| D["Google Play 美区订阅"]
+    B -->|"iPhone + 美区 Apple ID + 稳定礼品卡"| E["App Store 内购（留意礼品卡波动）"]
+    B -->|"想用支付宝 / 微信 / 对公省心稳定开通"| F["顿哥 AI 免密自助直充（2分钟到账）"]
+```
 
-| 套餐名称 | 定位与额度 | 常见渠道方式 | 参考入口 |
-| :--- | :--- | :--- | :--- |
-| **ChatGPT / Codex GO 月卡** | 轻量日常问答入门 | 24h 自助卡密 | [前往查看](https://gptcodexs.com/?ref=github) |
-| **ChatGPT Plus 正规月卡** | 主力办公学习 · 含基础 Codex 权限 | 24h 自助卡密 · 质保 30 天 | [前往查看](https://gptcodexs.com/?ref=github) |
-| **ChatGPT Plus 官方半价月卡** | 仅限官网弹出半价优惠资格的账号 | 24h 自助卡密 · 质保 30 天 | [前往查看](https://gptcodexs.com/?ref=github) |
-| **Codex 额度 250 / 500 / 1000 点** | 编程助手独立点数补充包 | 自动发卡 / 1对1 交付 | [前往查看](https://gptcodexs.com/?ref=github) |
-| **ChatGPT Pro 5X / 20X / 50X** | Plus 的 5 倍 / 20 倍 / 50 倍额度 | 人工 1 对 1 原号直充 | [前往查看](https://gptcodexs.com/?ref=github) |
-| **Gemini Google AI Ultra 5x** | Google 100 刀旗舰档订阅 | iOS 渠道自助卡密 | [前往查看](https://gptcodexs.com/?ref=github) |
+先说结论：
 
-## 选渠道的 3 条核心安全底线
+- **有真实海外信用卡**：优先官网直接绑卡，最直接；
+- **没有海外卡，想省事、长期稳定用**：优先选正规通道的免密自助直充，例如 [顿哥 AI（gptcodexs.com）](https://gptcodexs.com/?ref=github)（支持**支付宝、微信付款**及**企业对公开票**，直充你自己在官网注册的原号，老号续费完整保留历史聊天记录）；
+- **有美区 Apple ID / Google Play 环境**：可走移动端内购，但需注意礼品卡供货波动与地区风控；
+- **避坑底线**：不要为了贪几十块便宜去买来路不明的共享号或黑卡代充，自己的主力账号和聊天数据远比差价值钱。
 
-1. **只充自己的官网原号**：不要买共享号或来路不明的成品号，聊天记录与数据归属自己最安全。
-2. **绝不交出账号密码**：正规的自助卡密核销与人工协助方式均不需要提供官网登录密码。
-3. **警惕过低价格与黑卡**：优先选择一卡绑定一号、明确提供 30 天订阅质保及失败全额退款的渠道（例如支持支付宝/微信且可对公开票的 [顿哥 AI](https://gptcodexs.com/?ref=github)）。
+| 充值方式 | 推荐指数 | 适合人群 | 操作难度 | 现状与结论（2026 年 12 月） |
+| :--- | :---: | :--- | :---: | :--- |
+| 官方海外信用卡 | ★★★★★ | 持有真实海外银行卡的用户 | 高 | 最正规，但绝大多数国内用户没有可用海外卡。 |
+| [顿哥 AI（自助直充）](https://gptcodexs.com/?ref=github) | ★★★★☆ | 想用支付宝 / 微信 / 对公快速开通的人 | **极低** | 正规卡付通道，全程免密直充原号，质保 30 天订阅，支持老号续费与失败全额退款（12 月 8 日复测可用）。 |
+| Google Play 内购 | ★★★☆☆ | 安卓用户 + 国内双币卡 | 中高 | 走 Google 收单，成功率高于网页直付，但需美区环境与节点。 |
+| Apple ID 礼品卡内购 | ★★★☆☆ | 已有美区 Apple ID 的苹果用户 | 中高 | 正规，但美区礼品卡存在溢价、汇损与偶尔断货波动。 |
+| 国内双币卡官网直付 | ★★☆☆☆ | 想先在官网自行尝试的人 | 高 | Stripe 地区风控极严，拒付率高，连续失败建议立即停止重试。 |
+| 第三方虚拟信用卡（VCC） | ★★☆☆☆ | 熟悉卡段与风控规则的老手 | 高 | 多家老牌虚拟卡停服或高损耗，新手折腾成本远高于差价。 |
+
+---
+
+## 自助充值完整图文实操（顿哥 AI）
+
+下面以目前实测最省心的 [顿哥 AI（gptcodexs.com）](https://gptcodexs.com/?ref=github) 为例，演示从选套餐到原号到账的完整流程（最新实时价格请以官网页面为准）。
+
+核心优势：
+
+- **全程免密直充原号**：不需要提供 ChatGPT 密码，保护个人对话记录与自定义 GPT；
+- **全品类覆盖**：支持 **ChatGPT Plus（正规 / 半价）**、**ChatGPT GO**、**Pro 5X / 20X / 50X**、**Codex 250 / 500 / 1000 点数** 及 **Gemini AI Ultra 5x**；
+- **高客单人工 1 对 1**：高档位 Pro 与大额 Codex 点数配备人工 1 对 1 协助交付，企业与工作室支持批量采购及对公开票；
+- **售后透明有兜底**：质保 30 天订阅周期，若遇充值失败当天全额退款。
+
+![顿哥 AI 官网首页](images/dunge-home.png)
+
+### 第一步：选择适合自己的套餐
+
+打开 [顿哥 AI 官网套餐区](https://gptcodexs.com/?ref=github)，顶部支持按 **ChatGPT Plus / GO**、**ChatGPT Pro**、**Codex 额度**、**Gemini AI** 一键筛选：
+
+- **日常主力办公 / 学习 / 轻中度写代码**：选 `ChatGPT Plus 月卡 · 正规质保`（自带基础 Codex 权限）；若你的官网账号本身弹出了官方 50% 半价入口，可选 `官方半价` 规格；
+- **高频 Codex 编程 / 重度研究 / 工作室**：直接选 `ChatGPT Pro 5X / 20X / 50X` 或单独补充 `Codex 250 / 500 / 1000 点数`；
+- **Google 旗舰模型需求**：切换至 `Gemini AI` 选 `Gemini Google AI Ultra 5x`。
+
+![选择 ChatGPT Plus / Pro / Codex 套餐](images/dunge-plans.png)
+
+### 第二步：确认套餐并完成支付宝 / 微信付款
+
+点击对应套餐的「立即订阅」后，在站内确认弹窗中填写你常用的 **接收卡密邮箱 / QQ**（建议与收银台保持一致，方便随时找回订单与售后），随后进入担保收银台完成 **支付宝或微信扫码付款**。
+
+- **自助卡密套餐**（Plus / GO / Codex 250 & 500 点 / Gemini Ultra）：付款后 **1 秒自动发放专属自助充值卡密**；
+- **人工 1 对 1 套餐**（Pro 5X / 20X / 50X / Codex 1000 点）：付款后凭订单号联系官网客服 QQ，人工 1 对 1 协助完成原号直充。
+
+### 第三步：自助核销到账（约 2 分钟，无需密码）
+
+拿到自助卡密后，按随单附带的核销链接与图文步骤操作：先在浏览器登录你自己的 ChatGPT 官网账号，复制临时会话信息并连同卡密提交，系统即自动通过正规海外卡为你的原号完成订阅扣款，约 **1–3 分钟** 刷新官网即可看到会员生效。
+
+网站内置了完整的图文教程专栏，新手照着步骤操作基本一次成功：
+
+![ChatGPT Plus 自助充值四步图文教程](images/dunge-tutorial.png)
+
+### 第四步：订单查询、售后与更多实用教程
+
+付款后离开页面也不用担心：点击网站顶部的「**查询订单**」即可随时查回记录或提取卡密；若需要排查网络/限频问题、对比套餐或了解企业开票，可直接阅读站内 **充值教程专栏**（持续更新 60+ 篇实战指南）：
+
+![顿哥 AI 充值教程专栏](images/dunge-blog.png)
+
+---
+
+## 2026 年 OpenAI / Codex / Gemini 套餐结构解析
+
+目前主流个人与开发订阅体系主要分为四条线（最新实时报价见 [顿哥 AI 官网](https://gptcodexs.com/?ref=github)）：
+
+- **ChatGPT Plus / GO**：Plus 为 20 美元官方档位，兼顾主力对话、文件与图像能力以及基础 Codex 编程权限；GO 为轻量入门档；
+- **ChatGPT Pro（5X / 20X / 50X）**：对应 100 美元 / 200 美元 / 500 美元高阶档位，面向高频 Codex 开发、长上下文推理与工作室重度并发场景；
+- **Codex 独立额度点数（250 / 500 / 1000 点）**：适合已有 Plus 但在项目冲刺期需要额外补充编程额度的开发者；
+- **Gemini Google AI Ultra 5x**：Google 100 美元旗舰档，解锁顶级多模态与超大上下文配额。
+
+### 持续复测日志
+
+- **2026 年 12 月 8 日（实测可用）**：复测确认 [顿哥 AI（gptcodexs.com）](https://gptcodexs.com/?ref=github) 全系列 ChatGPT Plus / Pro / Codex 额度 / Gemini Ultra 均正常接单，24h 自助卡密秒发、高客单人工 1 对 1 交付顺畅，老号续费正常；同步上线图文教程专栏。
+- **2026 年 12 月 5 日（实测可用）**：完成全站套餐核验，实测 Plus 正规月卡、官方半价月卡、Pro 5X/20X/50X 及 Codex 点数原号直充稳定到账。
+
+---
+
+## 为什么国内用户自己绑卡经常失败？
+
+绝大多数人并不是步骤不对，而是触发了海外收单与风控机制：
+
+1. **Stripe 区域校验极严**：国内 Visa / Mastercard 双币卡在 OpenAI 网页端结账经常直接报 `Card declined` 或 `Your card has been declined`；
+2. **三要素不一致**：发卡行所在国家、账单地址与当前网络 IP 归属地不匹配；
+3. **礼品卡与虚拟卡波动**：部分外区礼品卡渠道收紧或溢价严重，虚拟卡卡段频繁被拉黑、充值损耗高；
+4. **反复点击触发连坐风控**：同一张被拒的卡短时间内连续多次点击支付，极易加重账号支付风控。
+
+> **建议**：如果官网绑卡连续失败 2 次以上，不要反复强试，直接切换到支持支付宝/微信且无需提供密码的正规自助渠道（如 [顿哥 AI](https://gptcodexs.com/?ref=github)）会稳妥得多。
+
+---
+
+## 常见问题速查
+
+- **Q：充值需要交出我的 ChatGPT 账号密码吗？**
+  A：不需要。全程免密，仅通过官方支持的自助核销或人工协助流程直充你自己的原号。
+- **Q：老号续费会影响以前的聊天记录和项目吗？**
+  A：不会。直充原号，历史对话、记忆与自定义设置全部保留。
+- **Q：充值失败了怎么办？**
+  A：凭订单号联系页面客服即可当天全额退款。
+- **Q：公司或实验室采购能对公开票吗？**
+  A：支持批量采购、对公转账与开具正规发票，下单前后联系人工客服确认抬头即可。
+
+---
+
+## 全部文档索引
+
+- [国内 ChatGPT 充值教程（Plus 订阅与支付宝微信说明）](./docs/chatgpt-recharge-guide.md)
+- [ChatGPT Plus 与 Codex 额度关系及点数补充指南](./docs/chatgpt-plus-codex.md)
+- [ChatGPT Pro 5X / 20X / 50X 套餐对比与国内充值指南](./docs/chatgpt-pro-recharge-guide.md)
+- [Google Gemini AI Ultra 5x 国内开通与充值教程](./docs/gemini-ultra-recharge-guide.md)
+- [ChatGPT 充值常见问题、安全须知与企业开票说明](./docs/chatgpt-recharge-faq.md)
