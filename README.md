@@ -248,8 +248,9 @@ flowchart LR
 <!-- AUTO-SYNC-START -->
 ### 最新同步实战教程（自动更新）
 
+- `2026-12-09` · [ChatGPT Plus 官方半价月卡怎么看自己有没有资格？下单前必看核对方法](./docs/articles/guide-plus-half-price-check.md)
 - `2026-12-09` · [Google Gemini AI Ultra 5x 国内怎么开通？iOS 渠道自助卡密实操说明](./docs/articles/guide-gemini-ultra-5x-guide.md)
 - `2026-12-08` · [高频写代码选 ChatGPT Plus 加点数，还是直接上 Pro 5X？算清这笔账](./docs/articles/guide-pro-5x-vs-plus-codex.md)
 
-👉 查看全部 2 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 3 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
