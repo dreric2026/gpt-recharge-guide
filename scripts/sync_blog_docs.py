@@ -68,6 +68,11 @@ def normalize_url(href: str) -> str:
 def clean_brand(text: str) -> str:
     text = re.sub(r"充豹博客|充豹", BRAND_NAME, text)
     text = re.sub(r"顿哥\s*AI", BRAND_NAME, text)
+    # Strip any QQ numbers or QQ customer service mentions per brand policy
+    text = re.sub(r"联系客服\s*QQ\s*\*{0,2}422070786\*{0,2}", f"通过 [{BRAND_NAME} 官网]({SITE_ORIGIN}/?{REF_PARAM}) 联系在线客服", text)
+    text = re.sub(r"客服\s*QQ\s*[:：]?\s*\*{0,2}\d{5,12}\*{0,2}", f"{BRAND_NAME} 官网在线客服", text)
+    text = re.sub(r"\*{0,2}422070786\*{0,2}", "", text)
+    text = re.sub(r"邮箱\s*[或/]\s*QQ", "邮箱", text)
     return text
 
 
