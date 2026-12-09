@@ -10,13 +10,16 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
+import os
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
-from typing import List, Optional, Tuple
+from typing import Dict, List, Optional, Tuple
 
 SITE_ORIGIN = "https://gptcodexs.com"
 SITEMAP_URL = f"{SITE_ORIGIN}/sitemap.xml"
@@ -502,6 +505,98 @@ def rebuild_indexes() -> None:
     README_PATH.write_text(new_readme, encoding="utf-8")
 
 
+def strip_frontmatter(md_text: str) -> str:
+    m = re.match(r"^---\s*\n.*?\n---\s*\n", md_text, re.S)
+    return md_text[m.end():].strip() if m else md_text.strip()
+
+
+def crosspost_devto(title: str, md_text: str, canonical_url: str) -> None:
+    api_key = os.environ.get("DEVTO_API_KEY", "").strip()
+    if not api_key:
+        return
+    body = strip_frontmatter(md_text).replace("ref=github", "ref=devto")
+    # Remove leading H1 because Dev.to renders title separately
+    body = re.sub(r"^#\s+[^\n]+\n+", "", body, count=1)
+    payload = {
+        "article": {
+            "title": title,
+            "published": True,
+            "body_markdown": body,
+            "canonical_url": canonical_url,
+            "tags": ["ai", "chatgpt", "programming", "tutorial"],
+        }
+    }
+    req = urllib.request.Request(
+        "https://dev.to/api/articles",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "api-key": api_key,
+            "User-Agent": "CodexHubDocsSync/1.0",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+            print(f"[DEVTO] Published: {data.get('url', 'ok')}")
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:200]
+        print(f"[WARN] Dev.to cross-post HTTP {exc.code}: {err_body}", file=sys.stderr)
+    except Exception as exc:
+        print(f"[WARN] Dev.to cross-post failed: {exc}", file=sys.stderr)
+
+
+def crosspost_hashnode(title: str, md_text: str, canonical_url: str) -> None:
+    token = os.environ.get("HASHNODE_TOKEN", "").strip()
+    pub_id = os.environ.get("HASHNODE_PUB_ID", "").strip()
+    if not token or not pub_id:
+        return
+    body = strip_frontmatter(md_text).replace("ref=github", "ref=hashnode")
+    body = re.sub(r"^#\s+[^\n]+\n+", "", body, count=1)
+    mutation = """
+    mutation PublishPost($input: PublishPostInput!) {
+      publishPost(input: $input) {
+        post { url }
+      }
+    }
+    """
+    variables: Dict[str, object] = {
+        "input": {
+            "title": title,
+            "publicationId": pub_id,
+            "contentMarkdown": body,
+            "originalArticleURL": canonical_url,
+            "tags": [
+                {"slug": "chatgpt", "name": "ChatGPT"},
+                {"slug": "openai", "name": "OpenAI"},
+                {"slug": "ai", "name": "AI"},
+                {"slug": "coding", "name": "Coding"},
+            ],
+        }
+    }
+    req = urllib.request.Request(
+        "https://gql.hashnode.com/",
+        data=json.dumps({"query": mutation, "variables": variables}).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": token,
+            "User-Agent": "CodexHubDocsSync/1.0",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+            url = (data.get("data") or {}).get("publishPost", {}).get("post", {}).get("url")
+            print(f"[HASHNODE] Published: {url or data}")
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:200]
+        print(f"[WARN] Hashnode cross-post HTTP {exc.code}: {err_body}", file=sys.stderr)
+    except Exception as exc:
+        print(f"[WARN] Hashnode cross-post failed: {exc}", file=sys.stderr)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sync blog articles from gptcodexs.com to docs/articles/")
     ap.add_argument("--limit", type=int, default=2, help="Max new articles to sync per run (default: 2)")
@@ -523,6 +618,8 @@ def main() -> int:
             title, md = convert_html_to_markdown(html_text, lastmod, slug, url)
             target.write_text(md, encoding="utf-8")
             print(f"[SYNCED] {lastmod} | {slug}.md | {title}")
+            crosspost_devto(title, md, url)
+            crosspost_hashnode(title, md, url)
             synced += 1
         except Exception as exc:
             print(f"[WARN] Failed to sync {url}: {exc}", file=sys.stderr)
