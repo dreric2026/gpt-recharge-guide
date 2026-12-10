@@ -597,6 +597,96 @@ def crosspost_hashnode(title: str, md_text: str, canonical_url: str) -> None:
         print(f"[WARN] Hashnode cross-post failed: {exc}", file=sys.stderr)
 
 
+def md_to_telegraph_nodes(md_body: str) -> List[object]:
+    """Convert simple Markdown body to Telegraph Node array."""
+    nodes: List[object] = []
+    for raw_line in md_body.splitlines():
+        line = raw_line.strip()
+        if not line or line == "---":
+            continue
+        m_img = re.match(r"^!\[([^\]]*)\]\((https?://[^)]+)\)$", line)
+        if m_img:
+            nodes.append({"tag": "figure", "children": [{"tag": "img", "attrs": {"src": m_img.group(2)}}, {"tag": "figcaption", "children": [m_img.group(1)]}]})
+            continue
+        if line.startswith("### "):
+            nodes.append({"tag": "h4", "children": [line[4:].strip()]})
+            continue
+        if line.startswith("## "):
+            nodes.append({"tag": "h3", "children": [line[3:].strip()]})
+            continue
+        if line.startswith("> "):
+            nodes.append({"tag": "blockquote", "children": [line[2:].strip()]})
+            continue
+        if line.startswith("|"):
+            # Skip markdown table separator rows, flatten data rows cleanly
+            if re.match(r"^\|[\s\-:|]+\|$", line):
+                continue
+            cells = [c.strip().replace("**", "") for c in line.strip("|").split("|")]
+            nodes.append({"tag": "p", "children": [" ｜ ".join(cells)]})
+            continue
+        # Inline markdown links & bold cleanup into paragraph
+        clean_line = re.sub(r"^[-*]\s+", "• ", line)
+        parts: List[object] = []
+        pos = 0
+        for m in re.finditer(r"\[([^\]]+)\]\((https?://[^)]+)\)", clean_line):
+            if m.start() > pos:
+                parts.append(clean_line[pos:m.start()].replace("**", ""))
+            parts.append({"tag": "a", "attrs": {"href": m.group(2)}, "children": [m.group(1).replace("**", "")]})
+            pos = m.end()
+        if pos < len(clean_line):
+            parts.append(clean_line[pos:].replace("**", ""))
+        if parts:
+            nodes.append({"tag": "p", "children": parts})
+    return nodes
+
+
+def crosspost_telegraph(title: str, md_text: str) -> Optional[str]:
+    """Publish synced article to Telegraph (zero-config via api.telegra.ph)."""
+    token = os.environ.get("TELEGRAPH_ACCESS_TOKEN", "").strip()
+    try:
+        if not token:
+            acct_req = urllib.request.Request(
+                "https://api.telegra.ph/createAccount",
+                data=json.dumps({
+                    "short_name": "CodexHub",
+                    "author_name": BRAND_NAME,
+                    "author_url": f"{SITE_ORIGIN}/?ref=telegraph",
+                }).encode("utf-8"),
+                headers={"Content-Type": "application/json", "User-Agent": "CodexHubDocsSync/1.0"},
+                method="POST",
+            )
+            with urllib.request.urlopen(acct_req, timeout=15) as resp:
+                acct = json.loads(resp.read().decode("utf-8", errors="replace"))
+                token = (acct.get("result") or {}).get("access_token", "")
+        if not token:
+            return None
+        body = strip_frontmatter(md_text).replace("ref=github", "ref=telegraph")
+        body = re.sub(r"^#\s+[^\n]+\n+", "", body, count=1)
+        nodes = md_to_telegraph_nodes(body)
+        page_req = urllib.request.Request(
+            "https://api.telegra.ph/createPage",
+            data=json.dumps({
+                "access_token": token,
+                "title": title[:250],
+                "author_name": BRAND_NAME,
+                "author_url": f"{SITE_ORIGIN}/?ref=telegraph",
+                "content": nodes,
+                "return_content": False,
+            }).encode("utf-8"),
+            headers={"Content-Type": "application/json", "User-Agent": "CodexHubDocsSync/1.0"},
+            method="POST",
+        )
+        with urllib.request.urlopen(page_req, timeout=20) as resp:
+            res = json.loads(resp.read().decode("utf-8", errors="replace"))
+            url = (res.get("result") or {}).get("url")
+            if url:
+                print(f"[TELEGRAPH] Published: {url}")
+                return url
+    except Exception as exc:
+        print(f"[WARN] Telegraph cross-post failed: {exc}", file=sys.stderr)
+    return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sync blog articles from gptcodexs.com to docs/articles/")
     ap.add_argument("--limit", type=int, default=2, help="Max new articles to sync per run (default: 2)")
@@ -620,6 +710,7 @@ def main() -> int:
             print(f"[SYNCED] {lastmod} | {slug}.md | {title}")
             crosspost_devto(title, md, url)
             crosspost_hashnode(title, md, url)
+            crosspost_telegraph(title, md)
             synced += 1
         except Exception as exc:
             print(f"[WARN] Failed to sync {url}: {exc}", file=sys.stderr)
