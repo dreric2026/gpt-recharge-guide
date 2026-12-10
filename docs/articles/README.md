@@ -2,6 +2,7 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-10` · [重度 AI 工程师与工作室怎么选？ChatGPT Pro 20X 人工 1 对 1 直充体验](./guide-pro-20x-studio-guide.md)
 - `2026-12-09` · [ChatGPT Plus 官方半价月卡怎么看自己有没有资格？下单前必看核对方法](./guide-plus-half-price-check.md)
 - `2026-12-09` · [Google Gemini AI Ultra 5x 国内怎么开通？iOS 渠道自助卡密实操说明](./guide-gemini-ultra-5x-guide.md)
 - `2026-12-08` · [高频写代码选 ChatGPT Plus 加点数，还是直接上 Pro 5X？算清这笔账](./guide-pro-5x-vs-plus-codex.md)
