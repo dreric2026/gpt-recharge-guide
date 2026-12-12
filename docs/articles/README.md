@@ -2,6 +2,7 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-12` · [ChatGPT Pro 50X（500 美金档）适合哪些团队？顶配额度实战场景拆解](./guide-pro-50x-heavy-workflow.md)
 - `2026-12-11` · [预算有限想体验最新 AI 模型？ChatGPT / Codex GO 入门月卡真实评测](./guide-codex-go-beginner-guide.md)
 - `2026-12-11` · [为什么正规 ChatGPT 代充都不需要账号密码？揭秘安全自助核销原理](./guide-chatgpt-no-password-safety.md)
 - `2026-12-10` · [Stripe Card Declined Fix](./stripe-card-declined-fix.md)
