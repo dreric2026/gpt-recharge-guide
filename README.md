@@ -249,6 +249,7 @@ flowchart LR
 ### 最新同步实战教程（自动更新）
 
 - `2026-12-12` · [ChatGPT Pro 50X（500 美金档）适合哪些团队？顶配额度实战场景拆解](./docs/articles/guide-pro-50x-heavy-workflow.md)
+- `2026-12-12` · [Codex 1000 点数大额充值包怎么用最划算？项目赶工期不断档指南](./docs/articles/guide-codex-1000-manual-delivery.md)
 - `2026-12-11` · [预算有限想体验最新 AI 模型？ChatGPT / Codex GO 入门月卡真实评测](./docs/articles/guide-codex-go-beginner-guide.md)
 - `2026-12-11` · [为什么正规 ChatGPT 代充都不需要账号密码？揭秘安全自助核销原理](./docs/articles/guide-chatgpt-no-password-safety.md)
 - `2026-12-10` · [Stripe Card Declined Fix](./docs/articles/stripe-card-declined-fix.md)
@@ -257,5 +258,5 @@ flowchart LR
 - `2026-12-09` · [Google Gemini AI Ultra 5x 国内怎么开通？iOS 渠道自助卡密实操说明](./docs/articles/guide-gemini-ultra-5x-guide.md)
 - `2026-12-08` · [高频写代码选 ChatGPT Plus 加点数，还是直接上 Pro 5X？算清这笔账](./docs/articles/guide-pro-5x-vs-plus-codex.md)
 
-👉 查看全部 8 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 9 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
