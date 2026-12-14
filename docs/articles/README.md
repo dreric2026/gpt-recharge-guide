@@ -2,6 +2,7 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-14` · [写代码用 Codex 订阅额度还是买 OpenAI API？个人开发者月成本实测对比](./guide-codex-vs-api-cost.md)
 - `2026-12-14` · [ChatGPT Plus 到期后聊天记录会丢吗？原号续费与无缝衔接注意事项](./guide-chatgpt-renewal-tips.md)
 - `2026-12-14` · [【2026 亲测可用】支付宝 / 微信充值 ChatGPT Plus / Pro、Codex 与 Gemini｜四种充值方法对比指南](./chatgpt-recharge-methods-comparison-2026.md)
 - `2026-12-13` · [跨境电商卖家用 ChatGPT Plus 写 Listing、做客服与选品的实用订阅方案](./guide-crossborder-ecommerce-gpt.md)

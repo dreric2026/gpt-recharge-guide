@@ -248,6 +248,7 @@ flowchart LR
 <!-- AUTO-SYNC-START -->
 ### 最新同步实战教程（自动更新）
 
+- `2026-12-14` · [写代码用 Codex 订阅额度还是买 OpenAI API？个人开发者月成本实测对比](./docs/articles/guide-codex-vs-api-cost.md)
 - `2026-12-14` · [ChatGPT Plus 到期后聊天记录会丢吗？原号续费与无缝衔接注意事项](./docs/articles/guide-chatgpt-renewal-tips.md)
 - `2026-12-14` · [【2026 亲测可用】支付宝 / 微信充值 ChatGPT Plus / Pro、Codex 与 Gemini｜四种充值方法对比指南](./docs/articles/chatgpt-recharge-methods-comparison-2026.md)
 - `2026-12-13` · [跨境电商卖家用 ChatGPT Plus 写 Listing、做客服与选品的实用订阅方案](./docs/articles/guide-crossborder-ecommerce-gpt.md)
@@ -259,7 +260,6 @@ flowchart LR
 - `2026-12-10` · [Stripe Card Declined Fix](./docs/articles/stripe-card-declined-fix.md)
 - `2026-12-10` · [重度 AI 工程师与工作室怎么选？ChatGPT Pro 20X 人工 1 对 1 直充体验](./docs/articles/guide-pro-20x-studio-guide.md)
 - `2026-12-09` · [ChatGPT Plus 官方半价月卡怎么看自己有没有资格？下单前必看核对方法](./docs/articles/guide-plus-half-price-check.md)
-- `2026-12-09` · [Google Gemini AI Ultra 5x 国内怎么开通？iOS 渠道自助卡密实操说明](./docs/articles/guide-gemini-ultra-5x-guide.md)
 
-👉 查看全部 13 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 14 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
