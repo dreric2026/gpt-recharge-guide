@@ -249,6 +249,7 @@ flowchart LR
 ### 最新同步实战教程（自动更新）
 
 - `2026-12-14` · [ChatGPT Plus 到期后聊天记录会丢吗？原号续费与无缝衔接注意事项](./docs/articles/guide-chatgpt-renewal-tips.md)
+- `2026-12-14` · [【2026 亲测可用】支付宝 / 微信充值 ChatGPT Plus / Pro、Codex 与 Gemini｜四种充值方法对比指南](./docs/articles/chatgpt-recharge-methods-comparison-2026.md)
 - `2026-12-13` · [跨境电商卖家用 ChatGPT Plus 写 Listing、做客服与选品的实用订阅方案](./docs/articles/guide-crossborder-ecommerce-gpt.md)
 - `2026-12-13` · [研究生写论文、读文献、跑数据分析：Plus、Pro 5X 与 Gemini Ultra 怎么配？](./docs/articles/guide-academic-research-ai-plan.md)
 - `2026-12-12` · [ChatGPT Pro 50X（500 美金档）适合哪些团队？顶配额度实战场景拆解](./docs/articles/guide-pro-50x-heavy-workflow.md)
@@ -259,7 +260,6 @@ flowchart LR
 - `2026-12-10` · [重度 AI 工程师与工作室怎么选？ChatGPT Pro 20X 人工 1 对 1 直充体验](./docs/articles/guide-pro-20x-studio-guide.md)
 - `2026-12-09` · [ChatGPT Plus 官方半价月卡怎么看自己有没有资格？下单前必看核对方法](./docs/articles/guide-plus-half-price-check.md)
 - `2026-12-09` · [Google Gemini AI Ultra 5x 国内怎么开通？iOS 渠道自助卡密实操说明](./docs/articles/guide-gemini-ultra-5x-guide.md)
-- `2026-12-08` · [高频写代码选 ChatGPT Plus 加点数，还是直接上 Pro 5X？算清这笔账](./docs/articles/guide-pro-5x-vs-plus-codex.md)
 
-👉 查看全部 12 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 13 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
