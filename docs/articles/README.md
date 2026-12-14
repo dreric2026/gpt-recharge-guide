@@ -2,6 +2,7 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-14` · [ChatGPT Plus 到期后聊天记录会丢吗？原号续费与无缝衔接注意事项](./guide-chatgpt-renewal-tips.md)
 - `2026-12-13` · [跨境电商卖家用 ChatGPT Plus 写 Listing、做客服与选品的实用订阅方案](./guide-crossborder-ecommerce-gpt.md)
 - `2026-12-13` · [研究生写论文、读文献、跑数据分析：Plus、Pro 5X 与 Gemini Ultra 怎么配？](./guide-academic-research-ai-plan.md)
 - `2026-12-12` · [ChatGPT Pro 50X（500 美金档）适合哪些团队？顶配额度实战场景拆解](./guide-pro-50x-heavy-workflow.md)
