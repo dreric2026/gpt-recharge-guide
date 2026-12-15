@@ -2,15 +2,14 @@ name: Sync Blog Docs to Guide
 
 on:
   schedule:
-    # 每天 2 次（北京时间 10:00 与 19:30，刚好在主站 09:15 与 18:30 自动发文后）
-    - cron: "0 2 * * *"
-    - cron: "30 11 * * *"
+    # 每天固定北京时间早上 09:00（UTC 01:00）自动同步发布最新教程到 GitHub + Telegraph
+    - cron: "0 1 * * *"
   workflow_dispatch:
     inputs:
       limit:
         description: "本次最多同步篇数"
         required: false
-        default: "1"
+        default: "2"
 
 permissions:
   contents: write
@@ -33,7 +32,7 @@ jobs:
           HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
           HASHNODE_PUB_ID: ${{ secrets.HASHNODE_PUB_ID }}
         run: |
-          LIMIT="${{ github.event.inputs.limit || '1' }}"
+          LIMIT="${{ github.event.inputs.limit || '2' }}"
           python3 scripts/sync_blog_docs.py --limit "$LIMIT"
 
       - name: Commit and push if updated
