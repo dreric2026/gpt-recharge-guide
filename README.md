@@ -261,5 +261,5 @@ flowchart LR
 - `2026-12-12` · [Codex 1000 点数大额充值包怎么用最划算？项目赶工期不断档指南](./docs/articles/guide-codex-1000-manual-delivery.md)
 - `2026-12-11` · [预算有限想体验最新 AI 模型？ChatGPT / Codex GO 入门月卡真实评测](./docs/articles/guide-codex-go-beginner-guide.md)
 
-👉 查看全部 19 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 21 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
