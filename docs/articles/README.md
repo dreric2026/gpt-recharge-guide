@@ -4,6 +4,7 @@
 
 - `2026-12-16` · [独立开发者与自由职业者升级 Pro 5X 的 3 个信号：什么时候值得从 Plus 升级？](./guide-freelancer-ai-upgrade.md)
 - `2026-12-15` · [产品经理日常写 PRD、画原型与竞品调研：ChatGPT Plus 月卡高效上手指南](./guide-product-manager-gpt-workflow.md)
+- `2026-12-15` · [第一次用自助卡密充值 AI 会员？新手最常问的 6 个核销细节一次答清](./guide-ai-card-code-faq.md)
 - `2026-12-15` · [2026 ChatGPT Plus / Pro 充值代充保姆级全解：选档攻略、企业采购、10 大支付报错排查与防封自检清单](./chatgpt-plus-pro-codex-ultimate-guide-2026.md)
 - `2026-12-14` · [写代码用 Codex 订阅额度还是买 OpenAI API？个人开发者月成本实测对比](./guide-codex-vs-api-cost.md)
 - `2026-12-14` · [ChatGPT Plus 到期后聊天记录会丢吗？原号续费与无缝衔接注意事项](./guide-chatgpt-renewal-tips.md)
@@ -15,6 +16,7 @@
 - `2026-12-11` · [预算有限想体验最新 AI 模型？ChatGPT / Codex GO 入门月卡真实评测](./guide-codex-go-beginner-guide.md)
 - `2026-12-11` · [为什么正规 ChatGPT 代充都不需要账号密码？揭秘安全自助核销原理](./guide-chatgpt-no-password-safety.md)
 - `2026-12-10` · [Stripe Card Declined Fix](./stripe-card-declined-fix.md)
+- `2026-12-10` · [Post 20261210 7E8B4D](./post-20261210-7e8b4d.md)
 - `2026-12-10` · [重度 AI 工程师与工作室怎么选？ChatGPT Pro 20X 人工 1 对 1 直充体验](./guide-pro-20x-studio-guide.md)
 - `2026-12-09` · [ChatGPT Plus 官方半价月卡怎么看自己有没有资格？下单前必看核对方法](./guide-plus-half-price-check.md)
 - `2026-12-09` · [Google Gemini AI Ultra 5x 国内怎么开通？iOS 渠道自助卡密实操说明](./guide-gemini-ultra-5x-guide.md)

@@ -250,6 +250,7 @@ flowchart LR
 
 - `2026-12-16` · [独立开发者与自由职业者升级 Pro 5X 的 3 个信号：什么时候值得从 Plus 升级？](./docs/articles/guide-freelancer-ai-upgrade.md)
 - `2026-12-15` · [产品经理日常写 PRD、画原型与竞品调研：ChatGPT Plus 月卡高效上手指南](./docs/articles/guide-product-manager-gpt-workflow.md)
+- `2026-12-15` · [第一次用自助卡密充值 AI 会员？新手最常问的 6 个核销细节一次答清](./docs/articles/guide-ai-card-code-faq.md)
 - `2026-12-15` · [2026 ChatGPT Plus / Pro 充值代充保姆级全解：选档攻略、企业采购、10 大支付报错排查与防封自检清单](./docs/articles/chatgpt-plus-pro-codex-ultimate-guide-2026.md)
 - `2026-12-14` · [写代码用 Codex 订阅额度还是买 OpenAI API？个人开发者月成本实测对比](./docs/articles/guide-codex-vs-api-cost.md)
 - `2026-12-14` · [ChatGPT Plus 到期后聊天记录会丢吗？原号续费与无缝衔接注意事项](./docs/articles/guide-chatgpt-renewal-tips.md)
@@ -259,7 +260,6 @@ flowchart LR
 - `2026-12-12` · [ChatGPT Pro 50X（500 美金档）适合哪些团队？顶配额度实战场景拆解](./docs/articles/guide-pro-50x-heavy-workflow.md)
 - `2026-12-12` · [Codex 1000 点数大额充值包怎么用最划算？项目赶工期不断档指南](./docs/articles/guide-codex-1000-manual-delivery.md)
 - `2026-12-11` · [预算有限想体验最新 AI 模型？ChatGPT / Codex GO 入门月卡真实评测](./docs/articles/guide-codex-go-beginner-guide.md)
-- `2026-12-11` · [为什么正规 ChatGPT 代充都不需要账号密码？揭秘安全自助核销原理](./docs/articles/guide-chatgpt-no-password-safety.md)
 
-👉 查看全部 17 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 19 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
