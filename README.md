@@ -248,6 +248,7 @@ flowchart LR
 <!-- AUTO-SYNC-START -->
 ### 最新同步实战教程（自动更新）
 
+- `2026-12-17` · [2026年12月国内怎么充值 ChatGPT Plus？支付宝 / 微信 2 分钟免密开通教程](./docs/articles/2026-12-chatgpt-plus-china-recharge.md)
 - `2026-12-16` · [独立开发者与自由职业者升级 Pro 5X 的 3 个信号：什么时候值得从 Plus 升级？](./docs/articles/guide-freelancer-ai-upgrade.md)
 - `2026-12-15` · [产品经理日常写 PRD、画原型与竞品调研：ChatGPT Plus 月卡高效上手指南](./docs/articles/guide-product-manager-gpt-workflow.md)
 - `2026-12-15` · [第一次用自助卡密充值 AI 会员？新手最常问的 6 个核销细节一次答清](./docs/articles/guide-ai-card-code-faq.md)
@@ -259,7 +260,6 @@ flowchart LR
 - `2026-12-13` · [研究生写论文、读文献、跑数据分析：Plus、Pro 5X 与 Gemini Ultra 怎么配？](./docs/articles/guide-academic-research-ai-plan.md)
 - `2026-12-12` · [ChatGPT Pro 50X（500 美金档）适合哪些团队？顶配额度实战场景拆解](./docs/articles/guide-pro-50x-heavy-workflow.md)
 - `2026-12-12` · [Codex 1000 点数大额充值包怎么用最划算？项目赶工期不断档指南](./docs/articles/guide-codex-1000-manual-delivery.md)
-- `2026-12-11` · [预算有限想体验最新 AI 模型？ChatGPT / Codex GO 入门月卡真实评测](./docs/articles/guide-codex-go-beginner-guide.md)
 
-👉 查看全部 21 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 22 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->

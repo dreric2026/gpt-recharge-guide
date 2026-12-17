@@ -150,9 +150,10 @@ class ArticleParser(HTMLParser):
         if not self.in_article:
             if tag == "meta" and self._attr(attrs, "name") == "description":
                 self.meta_desc = self._attr(attrs, "content").strip()
-            if tag == "article" and "post" in cls.split():
+            if (tag == "article" and "post" in cls.split()) or (tag == "main" and "art-body" in cls.split()):
                 self.in_article = True
                 self.article_depth = 1
+                self.article_tag = tag
             return
 
         self.article_depth += 1
@@ -161,8 +162,8 @@ class ArticleParser(HTMLParser):
             self.skip_depth += 1
             return
 
-        # Skip CTA box and tags bar from main body (tags are captured separately)
-        if tag == "div" and "cta-box" in cls.split():
+        # Skip CTA box, breadcrumb, meta and tags bar from main body
+        if tag == "div" and any(c in cls.split() for c in ("cta-box", "art-cta", "crumb", "art-meta")):
             self.skip_depth = 1
             return
         if tag == "span" and "tag" in cls.split():
@@ -249,7 +250,7 @@ class ArticleParser(HTMLParser):
             self.article_depth -= 1
             return
 
-        if tag == "article" and self.article_depth == 1:
+        if tag in ("article", "main") and self.article_depth == 1:
             self.in_article = False
             self.article_depth = 0
             return
