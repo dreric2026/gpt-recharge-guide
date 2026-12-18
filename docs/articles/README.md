@@ -2,8 +2,10 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-18` · [2026年12月国内怎么充值 Gemini Pro / Ultra 5x？免绑海外卡 2 分钟开通教程](./2026-12-gemini-pro-ultra-china-recharge.md)
 - `2026-12-17` · [2026年12月国内怎么充值 ChatGPT Plus？支付宝 / 微信 2 分钟免密开通教程](./2026-12-chatgpt-plus-china-recharge.md)
 - `2026-12-16` · [独立开发者与自由职业者升级 Pro 5X 的 3 个信号：什么时候值得从 Plus 升级？](./guide-freelancer-ai-upgrade.md)
+- `2026-12-15` · [Post 20261215 97Fd46](./post-20261215-97fd46.md)
 - `2026-12-15` · [产品经理日常写 PRD、画原型与竞品调研：ChatGPT Plus 月卡高效上手指南](./guide-product-manager-gpt-workflow.md)
 - `2026-12-15` · [第一次用自助卡密充值 AI 会员？新手最常问的 6 个核销细节一次答清](./guide-ai-card-code-faq.md)
 - `2026-12-15` · [2026 ChatGPT Plus / Pro 充值代充保姆级全解：选档攻略、企业采购、10 大支付报错排查与防封自检清单](./chatgpt-plus-pro-codex-ultimate-guide-2026.md)
