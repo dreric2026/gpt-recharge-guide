@@ -2,8 +2,9 @@ name: Sync Blog Docs to Guide
 
 on:
   schedule:
-    # 每天北京时间早上 09:17（UTC 01:17，避开全球整点拥堵，紧接主站 09:15 自动发文后）同步到 GitHub + Telegraph
+    # 每天 2 次（北京时间 09:17 与 18:47，紧接主站 09:00 与 18:30 自动发文后）同步到 GitHub + Telegraph
     - cron: "17 1 * * *"
+    - cron: "47 10 * * *"
   workflow_dispatch:
     inputs:
       limit:
