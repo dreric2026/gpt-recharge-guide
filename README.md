@@ -261,5 +261,5 @@ flowchart LR
 - `2026-12-14` · [Post 20261214 A4De8A](./docs/articles/post-20261214-a4de8a.md)
 - `2026-12-14` · [写代码用 Codex 订阅额度还是买 OpenAI API？个人开发者月成本实测对比](./docs/articles/guide-codex-vs-api-cost.md)
 
-👉 查看全部 28 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 30 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
