@@ -248,6 +248,8 @@ flowchart LR
 <!-- AUTO-SYNC-START -->
 ### 最新同步实战教程（自动更新）
 
+- `2026-12-20` · [2026年12月国内怎么充值 Grok Plus / Premium？支付宝微信 24h 自动发卡教程](./docs/articles/2026-12-grok-china-recharge-guide.md)
+- `2026-12-20` · [2026年12月 Codex 额度不够用怎么充值？250 / 500 / 1000 点数国内购买教程](./docs/articles/2026-12-codex-credits-china-recharge.md)
 - `2026-12-19` · [2026年12月国内怎么充值 ChatGPT Pro（5X / 20X / 50X）？人工 1 对 1 原号直充教程](./docs/articles/2026-12-chatgpt-pro-china-daichong.md)
 - `2026-12-18` · [2026年12月国内怎么充值 Gemini Pro / Ultra 5x？免绑海外卡 2 分钟开通教程](./docs/articles/2026-12-gemini-pro-ultra-china-recharge.md)
 - `2026-12-17` · [2026年12月国内怎么充值 ChatGPT Plus？支付宝 / 微信 2 分钟免密开通教程](./docs/articles/2026-12-chatgpt-plus-china-recharge.md)
@@ -258,8 +260,6 @@ flowchart LR
 - `2026-12-15` · [2026 ChatGPT Plus / Pro 充值代充保姆级全解：选档攻略、企业采购、10 大支付报错排查与防封自检清单](./docs/articles/chatgpt-plus-pro-codex-ultimate-guide-2026.md)
 - `2026-12-14` · [Post 20261214 A4De8A](./docs/articles/post-20261214-a4de8a.md)
 - `2026-12-14` · [写代码用 Codex 订阅额度还是买 OpenAI API？个人开发者月成本实测对比](./docs/articles/guide-codex-vs-api-cost.md)
-- `2026-12-14` · [ChatGPT Plus 到期后聊天记录会丢吗？原号续费与无缝衔接注意事项](./docs/articles/guide-chatgpt-renewal-tips.md)
-- `2026-12-14` · [【2026 亲测可用】支付宝 / 微信充值 ChatGPT Plus / Pro、Codex 与 Gemini｜四种充值方法对比指南](./docs/articles/chatgpt-recharge-methods-comparison-2026.md)
 
-👉 查看全部 26 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 28 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
