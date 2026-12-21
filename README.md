@@ -261,5 +261,5 @@ flowchart LR
 - `2026-12-15` · [第一次用自助卡密充值 AI 会员？新手最常问的 6 个核销细节一次答清](./docs/articles/guide-ai-card-code-faq.md)
 - `2026-12-15` · [2026 ChatGPT Plus / Pro 充值代充保姆级全解：选档攻略、企业采购、10 大支付报错排查与防封自检清单](./docs/articles/chatgpt-plus-pro-codex-ultimate-guide-2026.md)
 
-👉 查看全部 34 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 36 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
