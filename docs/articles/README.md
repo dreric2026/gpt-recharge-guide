@@ -31,8 +31,10 @@
 - `2026-12-10` · [企业与高校实验室采购 ChatGPT Plus / Pro 如何对公转账与开具发票？](./guide-enterprise-invoice-guide.md)
 - `2026-12-10` · [Grok Member Recharge Guide](./grok-member-recharge-guide.md)
 - `2026-12-10` · [VS Code 与 Codex CLI 安装登录全教程：Plus 额度与 250 / 500 / 1000 点数选购](./codex-vscode-cli-setup-guide.md)
+- `2026-12-10` · [ChatGPT / Gemini 代充安全吗？防封避坑 4 条底线与企业对公开票指南](./chatgpt-recharge-safety-and-invoice.md)
 - `2026-12-09` · [ChatGPT Plus 官方半价月卡怎么看自己有没有资格？下单前必看核对方法](./guide-plus-half-price-check.md)
 - `2026-12-09` · [Google Gemini AI Ultra 5x 国内怎么开通？iOS 渠道自助卡密实操说明](./guide-gemini-ultra-5x-guide.md)
+- `2026-12-08` · [Tutorial Chatgpt Plus Self Recharge](./tutorial-chatgpt-plus-self-recharge.md)
 - `2026-12-08` · [高频写代码选 ChatGPT Plus 加点数，还是直接上 Pro 5X？算清这笔账](./guide-pro-5x-vs-plus-codex.md)
 
 ---
