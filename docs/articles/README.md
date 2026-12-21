@@ -2,6 +2,8 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-21` · [国内没有海外信用卡怎么开 ChatGPT Plus？2026年12月实测最稳 3 种方法](./2026-12-no-credit-card-chatgpt-plus.md)
+- `2026-12-21` · [2026年12月 ChatGPT Plus 到期怎么续费？老号原号续费不丢记录教程](./2026-12-chatgpt-plus-renewal-china.md)
 - `2026-12-20` · [2026年12月国内怎么充值 Grok Plus / Premium？支付宝微信 24h 自动发卡教程](./2026-12-grok-china-recharge-guide.md)
 - `2026-12-20` · [2026年12月 Codex 额度不够用怎么充值？250 / 500 / 1000 点数国内购买教程](./2026-12-codex-credits-china-recharge.md)
 - `2026-12-19` · [2026年12月国内怎么充值 ChatGPT Pro（5X / 20X / 50X）？人工 1 对 1 原号直充教程](./2026-12-chatgpt-pro-china-daichong.md)
