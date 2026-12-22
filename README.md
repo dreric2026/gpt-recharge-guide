@@ -248,6 +248,8 @@ flowchart LR
 <!-- AUTO-SYNC-START -->
 ### 最新同步实战教程（自动更新）
 
+- `2026-12-22` · [2026年12月怎么用微信支付充值 ChatGPT Plus / Codex？2 分钟到账指南](./docs/articles/2026-12-wechat-chatgpt-plus-tutorial.md)
+- `2026-12-22` · [2026年12月怎么用支付宝充值 ChatGPT Plus？全程免密 4 步实操](./docs/articles/2026-12-alipay-chatgpt-plus-tutorial.md)
 - `2026-12-21` · [国内没有海外信用卡怎么开 ChatGPT Plus？2026年12月实测最稳 3 种方法](./docs/articles/2026-12-no-credit-card-chatgpt-plus.md)
 - `2026-12-21` · [2026年12月 ChatGPT Plus 到期怎么续费？老号原号续费不丢记录教程](./docs/articles/2026-12-chatgpt-plus-renewal-china.md)
 - `2026-12-20` · [2026年12月国内怎么充值 Grok Plus / Premium？支付宝微信 24h 自动发卡教程](./docs/articles/2026-12-grok-china-recharge-guide.md)
@@ -258,8 +260,6 @@ flowchart LR
 - `2026-12-16` · [独立开发者与自由职业者升级 Pro 5X 的 3 个信号：什么时候值得从 Plus 升级？](./docs/articles/guide-freelancer-ai-upgrade.md)
 - `2026-12-15` · [Post 20261215 97Fd46](./docs/articles/post-20261215-97fd46.md)
 - `2026-12-15` · [产品经理日常写 PRD、画原型与竞品调研：ChatGPT Plus 月卡高效上手指南](./docs/articles/guide-product-manager-gpt-workflow.md)
-- `2026-12-15` · [第一次用自助卡密充值 AI 会员？新手最常问的 6 个核销细节一次答清](./docs/articles/guide-ai-card-code-faq.md)
-- `2026-12-15` · [2026 ChatGPT Plus / Pro 充值代充保姆级全解：选档攻略、企业采购、10 大支付报错排查与防封自检清单](./docs/articles/chatgpt-plus-pro-codex-ultimate-guide-2026.md)
 
-👉 查看全部 36 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 38 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
