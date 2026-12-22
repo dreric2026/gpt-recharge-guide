@@ -40,6 +40,8 @@
 - `2026-12-08` · [高频写代码选 ChatGPT Plus 加点数，还是直接上 Pro 5X？算清这笔账](./guide-pro-5x-vs-plus-codex.md)
 - `2026-12-08` · [Codex CLI 写代码额度不够用怎么办？250 / 500 / 1000 点数选购攻略](./guide-codex-cli-credits-guide.md)
 - `2026-12-07` · [国内用支付宝和微信开通 ChatGPT Plus 完整步骤（实测 2 分钟到账）](./guide-plus-wechat-alipay-guide.md)
+- `2026-12-05` · [Codex 250 / 500 / 1000 点数额度与 Gemini AI Ultra 充值指南](./tutorial-codex-credits-and-gemini-ultra.md)
+- `2026-12-05` · [ChatGPT Pro 5X / 20X / 50X 怎么选？高客单人工 1 对 1 充值全流程](./tutorial-chatgpt-pro-5x-20x-50x-guide.md)
 
 ---
 - [返回完整订阅百科首页](../../README.md) ｜ [访问 CodexHub · 码核 AI 官网](https://gptcodexs.com/?ref=github)

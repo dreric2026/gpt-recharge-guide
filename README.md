@@ -261,5 +261,5 @@ flowchart LR
 - `2026-12-15` · [Post 20261215 97Fd46](./docs/articles/post-20261215-97fd46.md)
 - `2026-12-15` · [产品经理日常写 PRD、画原型与竞品调研：ChatGPT Plus 月卡高效上手指南](./docs/articles/guide-product-manager-gpt-workflow.md)
 
-👉 查看全部 38 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 40 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
