@@ -2,6 +2,8 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-23` · [2026年12月开通 Gemini 提示 OR-CCSEH-21 / 无法订阅 Google AI Pro 怎么解决？](./2026-12-gemini-or-ccseh-21-fix.md)
+- `2026-12-23` · [2026年12月 ChatGPT Plus 和 Pro 5X 怎么选？写代码与科研真实差异对比](./2026-12-chatgpt-plus-vs-pro-5x.md)
 - `2026-12-22` · [2026年12月怎么用微信支付充值 ChatGPT Plus / Codex？2 分钟到账指南](./2026-12-wechat-chatgpt-plus-tutorial.md)
 - `2026-12-22` · [2026年12月怎么用支付宝充值 ChatGPT Plus？全程免密 4 步实操](./2026-12-alipay-chatgpt-plus-tutorial.md)
 - `2026-12-21` · [国内没有海外信用卡怎么开 ChatGPT Plus？2026年12月实测最稳 3 种方法](./2026-12-no-credit-card-chatgpt-plus.md)
