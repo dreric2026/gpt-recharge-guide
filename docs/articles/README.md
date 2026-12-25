@@ -2,6 +2,8 @@
 
 > 自动同步自 [CodexHub · 码核 AI 博客](https://gptcodexs.com/blog/?ref=github)，持续收录 ChatGPT Plus / Pro、Codex 与 AI 编程实战指南。
 
+- `2026-12-25` · [2026年12月企业 / 实验室批量采购 ChatGPT Plus、Pro 与 Gemini 怎么开发票？](./2026-12-enterprise-chatgpt-invoice.md)
+- `2026-12-25` · [2026年12月 ChatGPT GO 月卡（¥34.86）值不值得开？学生党入门实测](./2026-12-chatgpt-go-plan-worth-it.md)
 - `2026-12-24` · [2026年12月想用 Antigravity（反重力）配 Gemini Pro / Ultra 怎么开通？](./2026-12-gemini-antigravity-setup.md)
 - `2026-12-24` · [ChatGPT Plus 付款成功但页面还是 Free 怎么办？2026年12月 3 步快速排查](./2026-12-chatgpt-plus-free-after-pay.md)
 - `2026-12-23` · [2026年12月开通 Gemini 提示 OR-CCSEH-21 / 无法订阅 Google AI Pro 怎么解决？](./2026-12-gemini-or-ccseh-21-fix.md)

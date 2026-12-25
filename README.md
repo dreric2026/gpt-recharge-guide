@@ -248,6 +248,8 @@ flowchart LR
 <!-- AUTO-SYNC-START -->
 ### 最新同步实战教程（自动更新）
 
+- `2026-12-25` · [2026年12月企业 / 实验室批量采购 ChatGPT Plus、Pro 与 Gemini 怎么开发票？](./docs/articles/2026-12-enterprise-chatgpt-invoice.md)
+- `2026-12-25` · [2026年12月 ChatGPT GO 月卡（¥34.86）值不值得开？学生党入门实测](./docs/articles/2026-12-chatgpt-go-plan-worth-it.md)
 - `2026-12-24` · [2026年12月想用 Antigravity（反重力）配 Gemini Pro / Ultra 怎么开通？](./docs/articles/2026-12-gemini-antigravity-setup.md)
 - `2026-12-24` · [ChatGPT Plus 付款成功但页面还是 Free 怎么办？2026年12月 3 步快速排查](./docs/articles/2026-12-chatgpt-plus-free-after-pay.md)
 - `2026-12-23` · [2026年12月开通 Gemini 提示 OR-CCSEH-21 / 无法订阅 Google AI Pro 怎么解决？](./docs/articles/2026-12-gemini-or-ccseh-21-fix.md)
@@ -258,8 +260,6 @@ flowchart LR
 - `2026-12-21` · [2026年12月 ChatGPT Plus 到期怎么续费？老号原号续费不丢记录教程](./docs/articles/2026-12-chatgpt-plus-renewal-china.md)
 - `2026-12-20` · [2026年12月国内怎么充值 Grok Plus / Premium？支付宝微信 24h 自动发卡教程](./docs/articles/2026-12-grok-china-recharge-guide.md)
 - `2026-12-20` · [2026年12月 Codex 额度不够用怎么充值？250 / 500 / 1000 点数国内购买教程](./docs/articles/2026-12-codex-credits-china-recharge.md)
-- `2026-12-19` · [2026年12月国内怎么充值 ChatGPT Pro（5X / 20X / 50X）？人工 1 对 1 原号直充教程](./docs/articles/2026-12-chatgpt-pro-china-daichong.md)
-- `2026-12-18` · [2026年12月国内怎么充值 Gemini Pro / Ultra 5x？免绑海外卡 2 分钟开通教程](./docs/articles/2026-12-gemini-pro-ultra-china-recharge.md)
 
-👉 查看全部 44 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
+👉 查看全部 46 篇归档教程：[docs/articles/README.md](./docs/articles/README.md)
 <!-- AUTO-SYNC-END -->
